@@ -33,3 +33,10 @@ WHERE customerID = 1001;
 
 DELETE FROM customers
 WHERE customerID = 1001;
+
+
+1.Verify if new customer can be inserted into the customers table
+2.Verify if customer can be listed from country location or not
+3.Verify if customer can be listed on ascending order or not
+4.Verify if the customer can be updated or not
+5.Verify is the customer can be deleted or not
